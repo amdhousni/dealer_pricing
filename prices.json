@@ -1,0 +1,8 @@
+{
+  "Binglee": { "Headphones": 120, "Printer": 250 },
+  "DXC Electronics": { "Headphones": 130, "Mouse": 25, "Printer": 240 },
+  "Bobay": { "Headphones": 110, "Printer": 260 },
+  "GH Computers": { "Laptop": 950, "Printer": 230 },
+  "Tech city": { "Laptop": 1000, "Mouse": 20 },
+  "Ez PC": { "Laptop": 1050 }
+}
